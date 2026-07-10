@@ -26,3 +26,10 @@ menu = [
   { name = "/projects", url = "/projects", weight = 3 },
   { name = "/tags", url = "/tags", weight = 4 },
 ]
+
+[search]
+include_title = true
+include_description = true
+include_path = true
+include_content = true
+index_format = "elasticlunr_json"
