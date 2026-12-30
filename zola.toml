@@ -16,7 +16,7 @@ build_search_index = true
 theme = "catppuccin-mocha"
 
 [extra]
-theme = "auto"
+theme = "linkita"
 socials = [
   { name = "github", url = "https://github.com/pmoieni/", icon = "github" },
 ]
