@@ -1,4 +1,4 @@
-theme = "apollo"
+theme = "linkita"
 taxonomies = [{ name = "tags" }]
 
 # The URL the site will be built for
@@ -16,7 +16,7 @@ build_search_index = true
 theme = "catppuccin-mocha"
 
 [extra]
-theme = "linkita"
+theme = "auto"
 socials = [
   { name = "github", url = "https://github.com/pmoieni/", icon = "github" },
 ]
